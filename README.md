@@ -25,4 +25,5 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 |  |
 | ------- |
 | [2525-categorize-box-according-to-criteria](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
+| [2651-calculate-delayed-arrival-time](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 <!---LeetCode Topics End-->
