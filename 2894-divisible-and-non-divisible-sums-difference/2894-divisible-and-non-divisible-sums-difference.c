@@ -1,0 +1,12 @@
+int differenceOfSums(int n, int m) {
+    int c1=0,c2=0;
+    for(int i=1;i<=n;i++){
+        if(i%m==0){
+          c2+=i; 
+        }
+        else{
+         c1+=i;
+        }
+    }
+    return c1-c2;
+}
