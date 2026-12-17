@@ -24,6 +24,7 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 ## Math
 |  |
 | ------- |
+| [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [2525-categorize-box-according-to-criteria](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
 | [2651-calculate-delayed-arrival-time](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 <!---LeetCode Topics End-->
