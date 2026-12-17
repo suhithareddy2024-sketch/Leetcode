@@ -18,3 +18,11 @@ Java
 **Progress**
 
 I update this repository as I solve new problems and daily LeetCode challenges.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [2525-categorize-box-according-to-criteria](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
+<!---LeetCode Topics End-->
