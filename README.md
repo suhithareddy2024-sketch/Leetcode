@@ -24,6 +24,7 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0013-roman-to-integer) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
@@ -35,4 +36,12 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 | [2652-sum-multiples](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
