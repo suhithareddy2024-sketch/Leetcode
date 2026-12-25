@@ -47,6 +47,7 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -56,5 +57,6 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
