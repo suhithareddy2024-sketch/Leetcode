@@ -49,6 +49,7 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 | ------- |
 | [0035-search-insert-position](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0136-single-number) |
 | [0704-binary-search](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -78,4 +79,8 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 |  |
 | ------- |
 | [0136-single-number](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0136-single-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
