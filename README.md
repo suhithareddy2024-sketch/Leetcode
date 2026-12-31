@@ -25,6 +25,7 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0050-powx-n) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
@@ -83,4 +84,8 @@ I update this repository as I solve new problems and daily LeetCode challenges.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/suhithareddy2024-sketch/Leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
